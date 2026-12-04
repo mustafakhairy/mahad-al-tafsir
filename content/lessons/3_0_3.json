@@ -2,7 +2,7 @@
     "items": [
         {
             "kind": "youtube#playlistItem",
-            "etag": "vjpBC5cq9yG3vMWz-5M_foTCqMs",
+            "etag": "zG1qZULyoqDzRBFQMIyxOFkQto4",
             "id": "UExFRDREai1UNDNyTWFHRTlCRVhxeGlpQ2RsU0FyV25SaC40MDNEMzA0QTBFRThFMzBE",
             "snippet": {
                 "publishedAt": "2020-11-14T21:14:25Z",
@@ -140,7 +140,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "gBBqM6x8iQrHwh0ZWqyE6e9VOUc",
+            "etag": "y4di2swyiryL812xD6eI1hLiDqg",
             "id": "UExFRDREai1UNDNyTWFHRTlCRVhxeGlpQ2RsU0FyV25SaC4xNjIyNEE0MDEyRDlCMjBE",
             "snippet": {
                 "publishedAt": "2024-10-25T20:21:43Z",
@@ -191,7 +191,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "20emcIxB6slh2ulpP3q4FiOmCLI",
+            "etag": "hgcT8k9ECjTXNu1Mtb9DJ5dk-sc",
             "id": "UExFRDREai1UNDNyTWFHRTlCRVhxeGlpQ2RsU0FyV25SaC42MjYzMTMyQjA0QURCN0JF",
             "snippet": {
                 "publishedAt": "2019-09-30T20:34:10Z",
@@ -518,7 +518,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "fow82LfIVD3kkU7_FeXuHWX_0_w",
+            "etag": "KEn6PLC3W112s9lLiI3msXa7M_U",
             "id": "UExFRDREai1UNDNyTWFHRTlCRVhxeGlpQ2RsU0FyV25SaC5EMEEwRUY5M0RDRTU3NDJC",
             "snippet": {
                 "publishedAt": "2019-09-27T20:13:53Z",
@@ -656,7 +656,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "zXAdlzyCPE6RkyCvvnaAXIosfi0",
+            "etag": "1hNR6uhhImpVyOGesDLhUTEak4E",
             "id": "UExFRDREai1UNDNyTWFHRTlCRVhxeGlpQ2RsU0FyV25SaC42RTNCOEMxREI3Q0VDMjU2",
             "snippet": {
                 "publishedAt": "2021-03-27T21:54:45Z",
@@ -748,7 +748,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "rqj30_mSMqPn7LhLRbPAwi6r57Y",
+            "etag": "_9uP4hNaqlPm8MtJchjjB806sAw",
             "id": "UExFRDREai1UNDNyTWFHRTlCRVhxeGlpQ2RsU0FyV25SaC41QTY1Q0UxMTVCODczNThE",
             "snippet": {
                 "publishedAt": "2019-09-27T20:15:39Z",
@@ -1576,7 +1576,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "o5XgWuBMXkGw46F5jlzRdOyrp1c",
+            "etag": "hvSmMCFDqkrE-vm9uGqqIMOpRXo",
             "id": "UExFRDREai1UNDNyTWFHRTlCRVhxeGlpQ2RsU0FyV25SaC5EQkE3RTJCQTJEQkFBQTcz",
             "snippet": {
                 "publishedAt": "2021-06-21T20:44:25Z",

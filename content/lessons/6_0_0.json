@@ -2,7 +2,7 @@
     "items": [
         {
             "kind": "youtube#playlistItem",
-            "etag": "4syTGqSUAfprTvWOLHrb5Nipe_E",
+            "etag": "dbXGk4pirvrdsWloTjyHHba6u9E",
             "id": "UExFRDREai1UNDNyTzY0dVh2Z0VhQkJ6d1pWOW9DcGdoaC41NkI0NEY2RDEwNTU3Q0M2",
             "snippet": {
                 "publishedAt": "2019-07-02T11:45:53Z",
@@ -53,7 +53,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "O3z7GCkQXwRDEP00ybs6RDNsbLU",
+            "etag": "ZeblEzQk4jOCUupyK5_GDuHc7Kk",
             "id": "UExFRDREai1UNDNyTzY0dVh2Z0VhQkJ6d1pWOW9DcGdoaC4yODlGNEE0NkRGMEEzMEQy",
             "snippet": {
                 "publishedAt": "2019-07-02T11:47:08Z",
@@ -104,7 +104,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "X2dFAX4w_0dg7Qqh1q6rhChK2fo",
+            "etag": "YmMhSk2aOr8V40wbnQQ9BmD8qh8",
             "id": "UExFRDREai1UNDNyTzY0dVh2Z0VhQkJ6d1pWOW9DcGdoaC4wMTcyMDhGQUE4NTIzM0Y5",
             "snippet": {
                 "publishedAt": "2019-07-02T11:49:40Z",
