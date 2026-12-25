@@ -104,7 +104,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "BcJ-xHFZo_hH81P2xHdwt1rDo9c",
+            "etag": "BLY6VJspWauuemI45Hp5S4bEE-A",
             "id": "UExFRDREai1UNDNyUHdwTkcyT0RsejQ5WHp3TUIzWUlFRC4wOTA3OTZBNzVEMTUzOTMy",
             "snippet": {
                 "publishedAt": "2023-06-09T03:11:24Z",
@@ -155,7 +155,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "YYX31jlJq95Mx-f93IZU1PIP4Ew",
+            "etag": "gT14ClhHyf-IJ3EzmIFx5MThHq0",
             "id": "UExFRDREai1UNDNyUHdwTkcyT0RsejQ5WHp3TUIzWUlFRC4xMkVGQjNCMUM1N0RFNEUx",
             "snippet": {
                 "publishedAt": "2023-06-09T03:11:38Z",
@@ -308,7 +308,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "8tkW9H5nMaFPeXalx_pRFQ__yNc",
+            "etag": "y6uCcN3AR_Ais7eECIjdDa17ETY",
             "id": "UExFRDREai1UNDNyUHdwTkcyT0RsejQ5WHp3TUIzWUlFRC45NDk1REZENzhEMzU5MDQz",
             "snippet": {
                 "publishedAt": "2023-06-09T03:13:27Z",
@@ -920,7 +920,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "9Fn1O4ZFevZ-H_6RNnECrLQEYtk",
+            "etag": "Tjih3i0KTfVrqgBF2Bl7Af4F4G8",
             "id": "UExFRDREai1UNDNyUHdwTkcyT0RsejQ5WHp3TUIzWUlFRC4yMDhBMkNBNjRDMjQxQTg1",
             "snippet": {
                 "publishedAt": "2023-06-09T12:59:22Z",
@@ -1537,7 +1537,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "1QITHEsi52xkBazb_FUXXLEBwvA",
+            "etag": "GZoLUG-xzZ7JeWaXcJen3mtP-4Q",
             "id": "UExFRDREai1UNDNyUHdwTkcyT0RsejQ5WHp3TUIzWUlFRC41QUZGQTY5OTE4QTREQUU4",
             "snippet": {
                 "publishedAt": "2023-06-09T15:12:00Z",
@@ -1569,6 +1569,11 @@
                         "url": "https://i.ytimg.com/vi/8LNR0lv0h30/maxresdefault.jpg",
                         "width": 1280,
                         "height": 720
+                    },
+                    "fhd": {
+                        "url": "https://i.ytimg.com/vi/8LNR0lv0h30/fhddefault.jpg",
+                        "width": 1920,
+                        "height": 1080
                     }
                 },
                 "channelTitle": "علي هاني العقرباوي",
@@ -1588,7 +1593,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "Tj0iUdJxuG6R3vAPWWleWj-BW6c",
+            "etag": "IHIugHMDlapyb-kFJd2erVWnisQ",
             "id": "UExFRDREai1UNDNyUHdwTkcyT0RsejQ5WHp3TUIzWUlFRC4zRDBDOEZDOUM0MDY5NEEz",
             "snippet": {
                 "publishedAt": "2023-06-09T15:13:23Z",
@@ -1843,7 +1848,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "Oqe7Rg_j0qeXPg7_xXh0sANTyKE",
+            "etag": "U-t-vvVZhby_Ww1dEzJpbeKjxZU",
             "id": "UExFRDREai1UNDNyUHdwTkcyT0RsejQ5WHp3TUIzWUlFRC5ENjI1QUI0MDI5NEQzODFE",
             "snippet": {
                 "publishedAt": "2023-06-10T00:27:27Z",
@@ -1945,7 +1950,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "BcVQaUDWVRfMi25I4jxZWnj6kw4",
+            "etag": "-alw2bmcniqodXfpLmHh3YdRmig",
             "id": "UExFRDREai1UNDNyUHdwTkcyT0RsejQ5WHp3TUIzWUlFRC5GNDg1Njc1QzZERjlFRjE5",
             "snippet": {
                 "publishedAt": "2023-06-09T17:50:33Z",
@@ -2404,7 +2409,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "h_ivUMX90UEtoZaoSemE2iUgjJ0",
+            "etag": "Pb8xf_wilDelxWzcb69CtaJpFhQ",
             "id": "UExFRDREai1UNDNyUHdwTkcyT0RsejQ5WHp3TUIzWUlFRC40QzRDOEU0QUYwNUIxN0M1",
             "snippet": {
                 "publishedAt": "2023-06-09T22:33:39Z",
@@ -2608,7 +2613,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "u_BKw_6EmOOB6Z-ppTpnLBpi7BQ",
+            "etag": "14iIPHN38IKBY31Z0VPKscI_BT8",
             "id": "UExFRDREai1UNDNyUHdwTkcyT0RsejQ5WHp3TUIzWUlFRC4zMEQ1MEIyRTFGNzhDQzFB",
             "snippet": {
                 "publishedAt": "2023-06-10T07:25:50Z",
@@ -2640,6 +2645,11 @@
                         "url": "https://i.ytimg.com/vi/MNoVRA1Dyuc/maxresdefault.jpg",
                         "width": 1280,
                         "height": 720
+                    },
+                    "fhd": {
+                        "url": "https://i.ytimg.com/vi/MNoVRA1Dyuc/fhddefault.jpg",
+                        "width": 1920,
+                        "height": 1080
                     }
                 },
                 "channelTitle": "علي هاني العقرباوي",
@@ -2914,7 +2924,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "1OESrpAAGjj0KXbLLTisD81eov4",
+            "etag": "lmbZoqgY5OPEt5MxJcMhRwfEIvA",
             "id": "UExFRDREai1UNDNyUHdwTkcyT0RsejQ5WHp3TUIzWUlFRC40MDNEMzA0QTBFRThFMzBE",
             "snippet": {
                 "publishedAt": "2023-06-10T15:48:37Z",
@@ -3322,7 +3332,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "Rp25ZJoJBXpbsmdYVLpmOtkBwP8",
+            "etag": "iDkjoAqiiCVuW6gnjbyHaqiGktg",
             "id": "UExFRDREai1UNDNyUHdwTkcyT0RsejQ5WHp3TUIzWUlFRC5CNTcxMDQ0NThBNzMxODYz",
             "snippet": {
                 "publishedAt": "2023-06-10T14:58:32Z",
@@ -3354,6 +3364,11 @@
                         "url": "https://i.ytimg.com/vi/Ahl5PbvPuIc/maxresdefault.jpg",
                         "width": 1280,
                         "height": 720
+                    },
+                    "fhd": {
+                        "url": "https://i.ytimg.com/vi/Ahl5PbvPuIc/fhddefault.jpg",
+                        "width": 1920,
+                        "height": 1080
                     }
                 },
                 "channelTitle": "علي هاني العقرباوي",
@@ -3934,7 +3949,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "bokiyn_09R0hDUnKHtJrR3NgDuA",
+            "etag": "JFe2El8e9YmlQpigb8KUDf4b9C4",
             "id": "UExFRDREai1UNDNyUHdwTkcyT0RsejQ5WHp3TUIzWUlFRC40NzE2MTY1QTM3RUI3QkU3",
             "snippet": {
                 "publishedAt": "2023-06-22T14:34:48Z",

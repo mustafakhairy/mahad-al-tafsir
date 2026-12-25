@@ -206,7 +206,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "finGygmoZmQfeMAD_7cfnBKXuag",
+            "etag": "vyn1Keg2f_k3x8_pWwFQepdR77Q",
             "id": "UExFRDREai1UNDNyUEZDdWoyNUl0Rjh6c2pNelVhSlEyQS45ODRDNTg0QjA4NkFBNkQy",
             "snippet": {
                 "publishedAt": "2023-11-13T17:52:51Z",
@@ -461,7 +461,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "Mp2mPIlqEnKF8Gz1hNIm2KF1RN8",
+            "etag": "38nAkCnznJiuC_e9euGO_On4e-A",
             "id": "UExFRDREai1UNDNyUEZDdWoyNUl0Rjh6c2pNelVhSlEyQS41MjE1MkI0OTQ2QzJGNzNG",
             "snippet": {
                 "publishedAt": "2023-11-11T15:59:59Z",
@@ -1328,7 +1328,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "N936R8VM7WvOy71U9Ak68EoLmEw",
+            "etag": "Tpr4vEcKGBTmkUjwTkkTMWJQp0g",
             "id": "UExFRDREai1UNDNyUEZDdWoyNUl0Rjh6c2pNelVhSlEyQS5DQ0MyQ0Y4Mzg0M0VGOEYw",
             "snippet": {
                 "publishedAt": "2023-11-30T13:39:22Z",
@@ -1360,6 +1360,11 @@
                         "url": "https://i.ytimg.com/vi/zvXt9WuhLhM/maxresdefault.jpg",
                         "width": 1280,
                         "height": 720
+                    },
+                    "fhd": {
+                        "url": "https://i.ytimg.com/vi/zvXt9WuhLhM/fhddefault.jpg",
+                        "width": 1920,
+                        "height": 1080
                     }
                 },
                 "channelTitle": "علي هاني العقرباوي",
@@ -1430,7 +1435,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "1W5L7izCmlj2P0rSJ3k26QIIgcE",
+            "etag": "rDiNVeyTiRLUfrVq5HS_nois__c",
             "id": "UExFRDREai1UNDNyUEZDdWoyNUl0Rjh6c2pNelVhSlEyQS5DMkU4NTY1QUFGQTYwMDE3",
             "snippet": {
                 "publishedAt": "2023-12-01T19:11:04Z",
@@ -1532,7 +1537,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "1khRLzc8xOGwUVvt0iG3TEjNIPU",
+            "etag": "SSV_sSBEvhNMV1dRYu44QG-i-Cc",
             "id": "UExFRDREai1UNDNyUEZDdWoyNUl0Rjh6c2pNelVhSlEyQS43NDhFRTgwOTRERTU4Rjg3",
             "snippet": {
                 "publishedAt": "2023-12-04T13:28:42Z",
