@@ -1639,7 +1639,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "f0nMAGpYiRynATyDJdt_xd-CQiw",
+            "etag": "GJ-X2BUWde4GM9NC1YCfnfHwMbs",
             "id": "UExFRDREai1UNDNyUEZDdWoyNUl0Rjh6c2pNelVhSlEyQS4zRDBDOEZDOUM0MDY5NEEz",
             "snippet": {
                 "publishedAt": "2023-12-08T10:33:38Z",
@@ -1690,7 +1690,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "O3e1U6y8uRJubuCx93F4YF8tKrk",
+            "etag": "Wr_sPu29mMY1HtsGNlSJPI4ehz8",
             "id": "UExFRDREai1UNDNyUEZDdWoyNUl0Rjh6c2pNelVhSlEyQS5CMEQ2Mjk5NTc3NDZFRUNB",
             "snippet": {
                 "publishedAt": "2023-12-10T20:19:43Z",
@@ -1722,6 +1722,11 @@
                         "url": "https://i.ytimg.com/vi/GtMYshicOrg/maxresdefault.jpg",
                         "width": 1280,
                         "height": 720
+                    },
+                    "fhd": {
+                        "url": "https://i.ytimg.com/vi/GtMYshicOrg/fhddefault.jpg",
+                        "width": 1920,
+                        "height": 1080
                     }
                 },
                 "channelTitle": "علي هاني العقرباوي",
@@ -1792,7 +1797,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "oDIlCLdcowlV5rU7YhtHl8IKT4s",
+            "etag": "B_Gr2MLgzQcg8LuxikOZZhmzPIQ",
             "id": "UExFRDREai1UNDNyUEZDdWoyNUl0Rjh6c2pNelVhSlEyQS45RjNFMDhGQ0Q2RkFCQTc1",
             "snippet": {
                 "publishedAt": "2023-12-16T10:22:49Z",
@@ -1824,6 +1829,11 @@
                         "url": "https://i.ytimg.com/vi/wGk4dakzBzI/maxresdefault.jpg",
                         "width": 1280,
                         "height": 720
+                    },
+                    "fhd": {
+                        "url": "https://i.ytimg.com/vi/wGk4dakzBzI/fhddefault.jpg",
+                        "width": 1920,
+                        "height": 1080
                     }
                 },
                 "channelTitle": "علي هاني العقرباوي",

@@ -206,7 +206,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "cYeGYAw_u9UdU8wQiBIW81KVzrU",
+            "etag": "9z27D9x6lbLeufYHx5Wo9TbXEoo",
             "id": "UExFRDREai1UNDNyUHdwTkcyT0RsejQ5WHp3TUIzWUlFRC41MzJCQjBCNDIyRkJDN0VD",
             "snippet": {
                 "publishedAt": "2023-06-09T03:12:01Z",
@@ -238,6 +238,11 @@
                         "url": "https://i.ytimg.com/vi/UmNi0YARxvY/maxresdefault.jpg",
                         "width": 1280,
                         "height": 720
+                    },
+                    "fhd": {
+                        "url": "https://i.ytimg.com/vi/UmNi0YARxvY/fhddefault.jpg",
+                        "width": 1920,
+                        "height": 1080
                     }
                 },
                 "channelTitle": "علي هاني العقرباوي",
@@ -257,7 +262,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "9dPyCEAi8VL7_mo27eUQRt-aEMc",
+            "etag": "RWyyN0naNxqOev2T4yhvRHy346U",
             "id": "UExFRDREai1UNDNyUHdwTkcyT0RsejQ5WHp3TUIzWUlFRC5DQUNERDQ2NkIzRUQxNTY1",
             "snippet": {
                 "publishedAt": "2023-06-09T03:12:23Z",
@@ -512,7 +517,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "soPNLf11yF051TGlco-TbTMVlkE",
+            "etag": "7GeFCgRMPw1_6YliwiAdvgPrglw",
             "id": "UExFRDREai1UNDNyUHdwTkcyT0RsejQ5WHp3TUIzWUlFRC45ODRDNTg0QjA4NkFBNkQy",
             "snippet": {
                 "publishedAt": "2023-06-09T08:57:13Z",
@@ -665,7 +670,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "QY23JxOfAUdYKKNU5VWJZ773uLM",
+            "etag": "7zPE0z7qHVLOO1bqyxKzHF_D1PM",
             "id": "UExFRDREai1UNDNyUHdwTkcyT0RsejQ5WHp3TUIzWUlFRC5EQUE1NTFDRjcwMDg0NEMz",
             "snippet": {
                 "publishedAt": "2023-06-09T12:50:48Z",
@@ -697,6 +702,11 @@
                         "url": "https://i.ytimg.com/vi/39cDqpj6lTA/maxresdefault.jpg",
                         "width": 1280,
                         "height": 720
+                    },
+                    "fhd": {
+                        "url": "https://i.ytimg.com/vi/39cDqpj6lTA/fhddefault.jpg",
+                        "width": 1920,
+                        "height": 1080
                     }
                 },
                 "channelTitle": "علي هاني العقرباوي",
@@ -2052,7 +2062,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "UTmqmSmXJlglv0TOg5CxIelxH2w",
+            "etag": "Bo-L2uuC9xApy8V_jjMxwN1ir2E",
             "id": "UExFRDREai1UNDNyUHdwTkcyT0RsejQ5WHp3TUIzWUlFRC45NkVENTkxRDdCQUFBMDY4",
             "snippet": {
                 "publishedAt": "2023-06-09T17:53:21Z",
@@ -3592,7 +3602,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "Zg2yYYzdb2xfPLG1v5ScVfFUO1Q",
+            "etag": "IsPSAFyUxb5WOqCEVqdqHazCmrA",
             "id": "UExFRDREai1UNDNyUHdwTkcyT0RsejQ5WHp3TUIzWUlFRC4xNjIyNEE0MDEyRDlCMjBE",
             "snippet": {
                 "publishedAt": "2023-06-11T14:36:21Z",

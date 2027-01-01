@@ -2,7 +2,7 @@
     "items": [
         {
             "kind": "youtube#playlistItem",
-            "etag": "EtpP9SDqO_mHidNyMCQAwZviSHw",
+            "etag": "dF_9NUIxsQYZ3Mfxtx4MjdoYEuA",
             "id": "UExFRDREai1UNDNyTUpVd29ldzRaOUxpMWFaNmFEVlRuOC41NkI0NEY2RDEwNTU3Q0M2",
             "snippet": {
                 "publishedAt": "2023-04-22T09:48:20Z",
@@ -104,7 +104,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "ZGr7ZpFt5t80JFhgKJlumzqyUSI",
+            "etag": "1tcpky2BmcaY8_8xUUQHoAIFIv8",
             "id": "UExFRDREai1UNDNyTUpVd29ldzRaOUxpMWFaNmFEVlRuOC4wMTcyMDhGQUE4NTIzM0Y5",
             "snippet": {
                 "publishedAt": "2023-04-24T12:31:43Z",
@@ -1068,7 +1068,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "Udw6RA1s2yd0MEDt7-3tGWn_SoQ",
+            "etag": "83sky3bvIx9qPm3Jd6jbfOemR6s",
             "id": "UExFRDREai1UNDNyTUpVd29ldzRaOUxpMWFaNmFEVlRuOC5GM0Q3M0MzMzY5NTJFNTdE",
             "snippet": {
                 "publishedAt": "2023-08-13T08:39:46Z",
@@ -2394,7 +2394,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "LF9Clv7WS1qqx_l0ra2ivMuUV74",
+            "etag": "CBCiUGxQcA_kGX9NsX6yWqU2PLE",
             "id": "UExFRDREai1UNDNyTUpVd29ldzRaOUxpMWFaNmFEVlRuOC4yQUJFNUVCMzVDNjcxRTlF",
             "snippet": {
                 "publishedAt": "2023-08-13T10:13:50Z",
@@ -3210,7 +3210,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "FPInubTPhwQhxy88cv6Y90yHZQc",
+            "etag": "TuLgYt50cM-AhELx_7BK3MsY3M4",
             "id": "UExFRDREai1UNDNyTUpVd29ldzRaOUxpMWFaNmFEVlRuOC4wRjhFM0MxMTU1MEUzQ0VB",
             "snippet": {
                 "publishedAt": "2023-08-29T14:24:34Z",
@@ -3465,7 +3465,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "hoXvO5RIPFneOvhf-r4BVENhLeA",
+            "etag": "djBfwkjyvNZqDEY-6E1FuRvBZPw",
             "id": "UExFRDREai1UNDNyTUpVd29ldzRaOUxpMWFaNmFEVlRuOC42MjYzMTMyQjA0QURCN0JF",
             "snippet": {
                 "publishedAt": "2023-09-09T03:44:35Z",
@@ -4332,7 +4332,7 @@
         },
         {
             "kind": "youtube#playlistItem",
-            "etag": "tp2tG3Tsuloqt6F9npLie_KhbKM",
+            "etag": "iT7xwS56UkbP2q6T9XzHUOpk1fU",
             "id": "UExFRDREai1UNDNyTUpVd29ldzRaOUxpMWFaNmFEVlRuOC5CMUM0NzY5NzdEQzlGRjAx",
             "snippet": {
                 "publishedAt": "2023-11-13T17:39:09Z",
